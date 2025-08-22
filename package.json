@@ -1,0 +1,50 @@
+{
+  "name": "vue3-shared-lib-new",
+  "version": "1.0.0",
+  "description": "Shared Vue3 component library",
+  "main": "dist/esm.js",
+  "module": "dist/esm.js",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "build:watch": "rollup -c -w",
+    "dev": "rollup -c -w"
+  },
+  "keywords": [
+    "vue3",
+    "components",
+    "library"
+  ],
+  "author": "",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/esm.js",
+      "require": "./dist/umd.js"
+    }
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0",
+    "vuetify": "^3.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-alias": "^5.0.0",
+    "@rollup/plugin-commonjs": "^25.0.8",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.3.1",
+    "@vitejs/plugin-vue": "^4.6.2",
+    "rollup": "^4.6.1",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-postcss": "^4.0.2",
+    "rollup-plugin-vue": "^6.0.0",
+    "sass": "^1.69.0",
+    "vue": "^3.3.8",
+    "vuetify": "^3.4.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
